@@ -12,12 +12,12 @@ from datetime import datetime, timedelta
 import time
 
 # --- КОНФИГУРАЦИЯ БРЕНДА RAVELLON SHOP ---
-API_TOKEN = '9271013578:AAG-5IQiGmz_UCdTkCJCzulHCm2VmTC6OZU'
+API_TOKEN = '9007087776:AAGu1IiUMMp3Rae13h6sWVlHVRGLaxsIcrE'
 ADMIN_IDS = [8771415730, 8305624267, 7907584687 ]
 SHOP_NAME = "HYPEXO SHOP"
 MANAGER_USERNAME = "hypexxo_manager"
 INFO_CHANNEL = "https://t.me/hypeexo"
-BOT_USERNAME = "@Hypeexo_5bot"  
+BOT_USERNAME = "@Hypex3bot"  
 
 # Прямая ссылка на изображение профиля
 MAIN_IMG = "https://ibb.co/9ky8Jcvt"
